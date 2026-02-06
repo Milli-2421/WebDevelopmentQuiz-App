@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Quizes</title>
+    <script src="app.js" defer></script>
+ 
+</head>
+
+<body>
+    <header>
+        <h1>QUISES</h1>
+        <h3>Welcome to my quiz web app</h3>
+    </header>
+
+
+    <main>
+        <section id="StartView">
+            <h3>Chose a quiz</h3>
+        
+            <div id="QuizList"></div>
+
+        </section>
+
+        <section id="QuizView" hidden>
+            <h3 id="QuizTitle"></h3>
+
+            <div id="QuestionContainer">           
+
+            </div>
+
+            <div class="QuizActions">
+                <button id="SubmitQuiz"> Submit </button>
+                <button id="BackToStart">Back to start page</button>
+            </div>
+
+        </section>
+        <section id="ResultView" hidden>
+            
+        <div id="ResultBox">
+
+
+              <p id="ResultText"></p>
+
+           
+
+            <div class="ResultAction">
+                <button id="Retry"> Retry </button>
+                <button id="ToStart">Back to start page</button>
+            </div>
+
+        </div>
+          
+
+        </section>     
+
+    </main>
+
+
+    <footer> copy right &copy; Million Kuflom .Net Cloud Developing </footer>
+</body>
+
+</html>
